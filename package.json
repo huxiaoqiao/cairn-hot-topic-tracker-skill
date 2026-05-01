@@ -1,0 +1,30 @@
+{
+  "name": "cairn-hot-topic-tracker-skill",
+  "version": "1.0.0",
+  "description": "OpenClaw Skill for multi-platform hot topic tracking (Weibo, Toutiao, Baidu)",
+  "main": "scripts/hot_topic_tracker.py",
+  "scripts": {
+    "test": "python -m pytest tests/ -v",
+    "fetch": "python scripts/hot_topic_tracker.py"
+  },
+  "keywords": [
+    "openclaw",
+    "skill",
+    "hot-topics",
+    "weibo",
+    "toutiao",
+    "baidu"
+  ],
+  "author": "Cairn Team",
+  "license": "MIT",
+  "devDependencies": {
+    "pytest": "^8.0.0"
+  },
+  "dependencies": {
+    "requests": "^2.31.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "python": ">=3.9.0"
+  }
+}

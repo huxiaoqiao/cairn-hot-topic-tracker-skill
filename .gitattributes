@@ -1,0 +1,25 @@
+* text=auto
+
+# Python
+*.py text eol=lf
+
+# Markdown
+*.md text
+
+# JSON
+*.json text
+
+# YAML
+*.yaml text
+*.yml text
+
+# Shell scripts
+*.sh text eol=lf
+
+# Binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.zip binary
+*.exe binary
