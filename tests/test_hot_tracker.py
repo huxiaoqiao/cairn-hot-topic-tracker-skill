@@ -26,7 +26,7 @@ def test_category_detection():
     assert fetcher._detect_category("某明星官宣恋情") == "娱乐"
     assert fetcher._detect_category("中国男足亚洲杯成绩") == "体育"
     assert fetcher._detect_category("春季养生注意事项") == "生活"
-    assert fetcher._detect_category("美联储加息会议") == "其他"
+    assert fetcher._detect_category("美联储加息会议") == "财经"
     assert fetcher._detect_category("完全不相关的随机话题") == "其他"
 
 def test_trend_detection():
